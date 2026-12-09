@@ -12,6 +12,7 @@
   python ai_control.py start --port 8080
   python ai_control.py smoke
   python ai_control.py stop
+  python ai_control.py logout
 """
 
 from __future__ import annotations
