@@ -152,6 +152,7 @@ unset DI_PHONE DI_PASSWORD DI_CARD_KEY
 使用指南：
 
 - [三平台安装启动与自测](docs/三平台安装启动与自测.md)
+- [macOS 安装、启动与排障教程](docs/mac启动教程.txt)
 - [无界面服务器与 AI 自动化操作](docs/无界面服务器与AI自动化操作.md)
 
 ---
@@ -182,6 +183,12 @@ python examples/ai_control.py smoke    # 链路自测
 
 授权由官网提供，本仓库不提供、也不受理。打开
 <https://datas.lovestoblog.com/> 获取；新用户可先在官网了解试用方式。
+
+**Q：卡密在哪里获取？**
+
+打开官网 <https://datas.lovestoblog.com/>，点页面顶部右侧的「交流」按钮
+（鼠标悬停显示二维码）扫码联系客服获取。拿到卡密后在页面顶部「卡密」输入框
+粘贴并点「兑换」。
 
 **Q：各版本有什么区别、怎么收费？**
 
