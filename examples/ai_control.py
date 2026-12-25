@@ -13,6 +13,7 @@
   python ai_control.py smoke
   python ai_control.py stop
   python ai_control.py logout
+  python ai_control.py exit
 """
 
 from __future__ import annotations
