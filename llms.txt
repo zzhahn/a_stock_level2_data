@@ -83,7 +83,9 @@ python examples/ai_control.py smoke
 ## 文档
 
 - `README.md` — 产品说明、数据覆盖、接口总览
+- `docs/README.md` — 用户文档索引
 - `docs/三平台安装启动与自测.md` — 桌面平台安装与首次自测
+- `docs/mac启动教程.txt` — macOS 安装、启动与排障
 - `docs/无界面服务器与AI自动化操作.md` — 服务器 / AI Agent 全流程
 - `docs/d1_http_api.md` — D1 HTTP 接口（资讯、快讯、榜单、F10）
 - `docs/d2_http_api.md` — D2 HTTP 接口（行情与统计）
