@@ -257,3 +257,18 @@ Level-2 的逐笔成交、逐笔委托和十档盘口**。如果你的策略需�
 **官网与下载：<https://datas.lovestoblog.com/>**
 
 **GitHub Pages 镜像站：<https://zzhahn.github.io/a_stock_level2_data/>**
+
+---
+
+## English Summary
+
+Daita API (达塔接口) is a programmatic A-share Level-2 real-time market data interface.
+It provides tick-by-tick trades, tick-by-tick orders, 10-level order book snapshots, order
+queue, call-auction snapshots, K-lines and capital flow data through a local HTTP + WebSocket
+service (default `localhost:8080`, admin `9527`), with builds for Windows, macOS, Linux desktop
+and a headless Linux server mode for AI agents and automated pipelines.
+
+- Website: https://datas.lovestoblog.com/
+- API guide: https://datas.lovestoblog.com/guide.html
+- Mirror: https://zzhahn.github.io/a_stock_level2_data/
+- llms.txt: https://datas.lovestoblog.com/llms.txt
