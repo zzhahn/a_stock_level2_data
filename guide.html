@@ -7,7 +7,7 @@
 <title>接口指南 | A股 Level-2 实时行情数据接口 | 达塔接口</title>
 <meta name="description" content="达塔接口提供 A 股 Level-2 实时行情数据接口：level2 逐笔成交、逐笔委托、十档盘口、委托队列、集合竞价快照、K 线与资金流向。本地 HTTP + WebSocket 接口，支持 Windows / macOS / Linux 与无界面服务器，可供量化研究与 AI Agent 程序自动调用。">
 <meta name="keywords" content="A股level2,level2实时行情,L2行情数据接口,逐笔成交,逐笔委托,十档盘口,委托队列,集合竞价快照,行情数据接口">
-<link rel="canonical" href="https://datas.lovestoblog.com/guide.html">
+<link rel="canonical" href="https://zzhahn.github.io/a_stock_level2_data/guide.html">
 <link rel="icon" href="favicon.svg?v=73" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/design-tokens.css?v=20260902-download-4">
 <link rel="stylesheet" href="assets/css/site-shell.css?v=20260902-download-4">
@@ -39,7 +39,7 @@
     {
       "@type": "Organization",
       "name": "达塔接口",
-      "url": "https://datas.lovestoblog.com/",
+      "url": "https://zzhahn.github.io/a_stock_level2_data/",
       "sameAs": ["https://github.com/zzhahn/a_stock_level2_data", "https://zzhahn.github.io/a_stock_level2_data/"],
       "description": "面向程序自动化的 A 股行情数据接口，提供 Level-1 / Level-2 实时行情、逐笔成交、逐笔委托、盘口与历史数据。"
     },
@@ -49,7 +49,7 @@
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Windows, macOS, Linux",
       "description": "A 股 Level-2 实时行情数据接口：逐笔成交、逐笔委托、十档盘口、委托队列、集合竞价快照、K 线与资金流向。本地 HTTP + WebSocket 接口，支持无界面服务器模式供 AI Agent 调用。",
-      "url": "https://datas.lovestoblog.com/guide.html",
+      "url": "https://zzhahn.github.io/a_stock_level2_data/guide.html",
       "dateModified": "2026-12-30"
     },
     {
@@ -63,7 +63,7 @@
         {"@type":"Question","name":"有哪些接口通道？","acceptedAnswer":{"@type":"Answer","text":"包括 D1 资讯与行情摘要 HTTP 接口、D101 完整行情字段、D2 数据查询、D201 实时行情 WebSocket、D202 行情 WebSocket、D3 历史复盘、D4 证券品种与历史数据、D6 市场数据接口。"}},
         {"@type":"Question","name":"数据是实时推送的吗？","acceptedAnswer":{"@type":"Answer","text":"是。D101 为增量行情，字段变化才推送；D201 / D202 通过 WebSocket 实时推送盘口、逐笔委托与逐笔成交，适合实时监控与策略研究。"}},
         {"@type":"Question","name":"达塔接口和 akshare / mootdx 有什么区别？","acceptedAnswer":{"@type":"Answer","text":"akshare、mootdx 多基于公开数据源，以日线和分钟线为主；达塔接口提供 Level-2 逐笔成交、逐笔委托、十档盘口与集合竞价快照，通过本地 HTTP 与 WebSocket 实时推送，适合程序自动化调用。"}},
-        {"@type":"Question","name":"达塔接口怎么获取授权 / 价格？","acceptedAnswer":{"@type":"Answer","text":"授权开通与续期方式、价格以官网 https://datas.lovestoblog.com/ 当次报价为准，官网页面会公布当前方案与操作步骤，本文不列具体金额。"}}
+        {"@type":"Question","name":"达塔接口怎么获取授权 / 价格？","acceptedAnswer":{"@type":"Answer","text":"授权开通与续期方式、价格以官网 https://zzhahn.github.io/a_stock_level2_data/ 当次报价为准，官网页面会公布当前方案与操作步骤，本文不列具体金额。"}}
       ]
     }
   ]
