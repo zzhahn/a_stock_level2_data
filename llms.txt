@@ -9,6 +9,7 @@
 >
 > **下载地址（官网，GitHub Pages，AI 与程序可直接抓取）：https://zzhahn.github.io/a_stock_level2_data/**
 > 安装包在官网提供；本仓库（main 分支）只放文档和示例。
+> 更新：2026-12-30
 
 ## 快速回答
 

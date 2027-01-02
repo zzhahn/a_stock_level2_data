@@ -1,4 +1,28 @@
 User-agent: *
 Allow: /
 
+# AI search & assistant crawlers (explicitly allowed)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Baiduspider
+User-agent: Bytespider
+User-agent: Sogou
+User-agent: YisouSpider
+User-agent: PetalBot
+User-agent: 360Spider
+User-agent: DeepSeekBot
+Allow: /
+
 Sitemap: https://zzhahn.github.io/a_stock_level2_data/sitemap.xml
