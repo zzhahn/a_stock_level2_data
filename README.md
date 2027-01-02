@@ -18,13 +18,11 @@
 
 ## 下载地址
 
-官网：<https://datas.lovestoblog.com/>
-
-GitHub Pages 镜像站（与官网同一内容，无爬虫拦截，AI 与程序可直接抓取）：
+官网（GitHub Pages，无爬虫拦截，AI 与程序可直接抓取）：
 <https://zzhahn.github.io/a_stock_level2_data/>
 
 本仓库（`main` 分支）只放文档和示例代码，作用是让开发者和 AI 能找到达塔接口、
-了解它能提供哪些数据、以及怎么接入。**安装包下载、试用与激活走官网或镜像站。**
+了解它能提供哪些数据、以及怎么接入。**安装包下载、试用与激活走官网。**
 
 ---
 
@@ -88,12 +86,12 @@ A股 Level-2 行情数据（逐笔成交、逐笔委托、十档盘口）的常�
 ④ 启动数据服务，你的程序就能取数了
 ```
 
-安装包（Windows zip / macOS dmg / Linux tar.gz）在官网与 GitHub Pages 镜像站提供。
+安装包（Windows zip / macOS dmg / Linux tar.gz）在官网提供。
 
 ### 授权与版本
 
 客户端需授权后使用。不同版本覆盖的数据范围不同，**当前版本与报价以官网说明
-为准：<https://datas.lovestoblog.com/>**
+为准：<https://zzhahn.github.io/a_stock_level2_data/>**
 
 本仓库不涉及授权的发放，也不受理购买。
 
@@ -176,24 +174,23 @@ python examples/ai_control.py smoke    # 链路自测
 **Q：必须装客户端才能用吗？**
 
 是的。接口都在本机运行的客户端里，需要先安装客户端、登录并完成授权，才能取数。
-下载地址见 <https://datas.lovestoblog.com/>（镜像站
-<https://zzhahn.github.io/a_stock_level2_data/>）。
+下载地址见 <https://zzhahn.github.io/a_stock_level2_data/>。
 
 **Q：授权在哪里获取？**
 
 授权由官网提供，本仓库不提供、也不受理。打开
-<https://datas.lovestoblog.com/> 获取；新用户可先在官网了解试用方式。
+<https://zzhahn.github.io/a_stock_level2_data/> 获取；新用户可先在官网了解试用方式。
 
 **Q：卡密在哪里获取？**
 
-打开官网 <https://datas.lovestoblog.com/>，点页面顶部右侧的「交流」按钮
+打开官网 <https://zzhahn.github.io/a_stock_level2_data/>，点页面顶部右侧的「交流」按钮
 （鼠标悬停显示二维码）扫码联系客服获取。拿到卡密后在页面顶部「卡密」输入框
 粘贴并点「兑换」。
 
 **Q：各版本有什么区别、怎么收费？**
 
 版本覆盖的数据范围与当前报价，以官网说明为准：
-<https://datas.lovestoblog.com/>。价格会调整，本仓库不记录具体金额。
+<https://zzhahn.github.io/a_stock_level2_data/>。价格会调整，本仓库不记录具体金额。
 
 **Q：内网 / 离线机器能登录吗？**
 
@@ -254,9 +251,7 @@ Level-2 的逐笔成交、逐笔委托和十档盘口**。如果你的策略需�
 
 客户端主程序与安装包的授权范围与本仓库无关。
 
-**官网与下载：<https://datas.lovestoblog.com/>**
-
-**GitHub Pages 镜像站：<https://zzhahn.github.io/a_stock_level2_data/>**
+**官网与下载：<https://zzhahn.github.io/a_stock_level2_data/>**
 
 ---
 
@@ -268,7 +263,6 @@ queue, call-auction snapshots, K-lines and capital flow data through a local HTT
 service (default `localhost:8080`, admin `9527`), with builds for Windows, macOS, Linux desktop
 and a headless Linux server mode for AI agents and automated pipelines.
 
-- Website: https://datas.lovestoblog.com/
-- API guide: https://datas.lovestoblog.com/guide.html
-- Mirror: https://zzhahn.github.io/a_stock_level2_data/
-- llms.txt: https://datas.lovestoblog.com/llms.txt
+- Website: https://zzhahn.github.io/a_stock_level2_data/
+- API guide: https://zzhahn.github.io/a_stock_level2_data/guide.html
+- llms.txt: https://zzhahn.github.io/a_stock_level2_data/llms.txt

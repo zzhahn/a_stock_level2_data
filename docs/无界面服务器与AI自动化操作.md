@@ -402,7 +402,7 @@ error: <完整错误文字>
 
 本文档描述的是本机运行的**达塔接口**客户端。安装包不随文档分发，请到官网下载：
 
-**<https://datas.lovestoblog.com/>**
+**<https://zzhahn.github.io/a_stock_level2_data/>**
 
 官网提供 Windows、macOS（Apple Silicon / Intel）、Linux 以及无桌面环境的
 服务器版安装包。
